@@ -683,7 +683,7 @@ body:not(.on-title) main .btn-danger:not(:disabled){color:#ffffff!important;}
 <script>
 (()=>{'use strict';
 // Analytics failure must never interrupt gameplay. No company names or save data are sent.
-function trackHitmakerPlay(mode){try{if(typeof window.gtag==='function')window.gtag('event','game_play_hitmaker',{send_to:'G-PD1WJ5QZM0',play_mode:mode});}catch{}}
+function trackHitmakerPlay(mode){try{if(typeof window.gtag==='function')window.gtag('event','game_play_hitmaker',{send_to:'G-PD1WJ5QZM0',play_mode:mode});;try{if(location.protocol==='https:'&&location.hostname==='akrrx7-lgtm.github.io'&&!window['ga-disable-G-PD1WJ5QZM0'])window.gtag('event','els_game_play',{send_to:'G-PD1WJ5QZM0',game_name:"ヒットメーカー",game_id:"hitmaker",game_category:"メインゲーム",play_action:mode==='new'?'start':'resume'})}catch(_){}}catch{}}
 const VERSION=27, AUTOKEY='game_maker_prototype_1990_auto_v1', SLOTKEY='game_maker_prototype_1990_slot_', ADS=[0,500,1000,3000,5000,10000];
 // 開発費（万円）・標準期間（四半期）・ジャンル別技術配分は試作版の仮設定。
 // 技術5項目：企画、プログラム、グラフィック、サウンド、独創性。重みは合計100。
